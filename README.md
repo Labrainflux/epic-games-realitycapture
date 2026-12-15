@@ -75,3 +75,4 @@ The CLI supports alignment, reconstruction, texturing and export commands, so a 
 RealityCapture is a trademark of Epic Games, Inc. Windows is a trademark of Microsoft Corporation. This page provides release notes and upgrade guidance for the Windows desktop application. Product names and version numbers referenced here belong to their respective owners.
 
 <!-- m:bec5b2db3e -->
+
